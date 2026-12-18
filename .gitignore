@@ -1,0 +1,6 @@
+# Token đăng nhập và danh sách hồ sơ — không bao giờ đưa lên git
+data/
+.wrangler/
+.dev.vars
+*.log
+CLAUDE.md
